@@ -12,7 +12,7 @@ Three to five teams each lead a fictional country in the Meranti Compact through
 
 No accounts. No server. No data leaves the room: the whole game is a single web page that runs offline in the browser.
 
-**Play it now:** https://suhaimizainalshah.github.io/ai-governance-table/
+**Play it now:** https://aibenar.dev/AI-Governance-Table/
 **Also on itch.io:** https://suhaimizs.itch.io/ai-governance-table
 
 ## Who it is for
