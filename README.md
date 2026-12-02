@@ -51,6 +51,11 @@ The simulation's design draws on these sources. Every link was verified live on 
 - Suhaimi Bin Zainal Shah. *EU AI Governance Tracker* — 18 incidents / 33 responses / 68 instruments, including the Market surveillance authorities table (14 in force, 8 bills, 5 not tracked). The source of the synthetic-media and designation-versus-resourcing scenarios: [suhaimizainalshah.github.io/EU-AI-Governance-Tracker](https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/).
 - Kolb, D. A. (1984). *Experiential Learning: Experience as the Source of Learning and Development.* Prentice Hall. The experiential learning cycle behind the decide–reveal–debrief arc: [learningfromexperience.com](https://learningfromexperience.com/).
 - Meadows, D. H. (2008). *Thinking in Systems: A Primer* (D. Wright, Ed.). Chelsea Green Publishing. ISBN 978-1603580557. The systems-thinking lens behind the token dynamics — stocks, flows, feedback and leverage points: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/801035/thinking-in-systems-by-donella-meadows/).
+- Axelrod, R. (1984). *The Evolution of Cooperation.* Basic Books. The iterated prisoner's dilemma, tit-for-tat, and the shadow of the future behind the betrayal mechanic.
+- Farrell, J., & Rabin, M. (1996). "Cheap Talk." *Journal of Economic Perspectives*, 10(3), 103–118. Why non-binding pledges can coordinate players whose interests align, and change nothing when they do not: [doi.org/10.1257/jep.10.3.103](https://doi.org/10.1257/jep.10.3.103).
+- Fisher, R., & Ury, W. (1981). *Getting to Yes: Negotiating Agreement Without Giving In.* Houghton Mifflin. Principled negotiation: interests over positions, and the BATNA.
+- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action.* Cambridge University Press. The eight design principles behind the pooled options.
+- Acharya, A. (2014). *Constructing a Security Community in Southeast Asia: ASEAN and the Problem of Regional Order.* 3rd ed. Routledge. The ASEAN Way behind the consensus round.
 
 ## How to run a workshop
 
@@ -61,6 +66,8 @@ Full run-of-show in [`FACILITATOR.md`](FACILITATOR.md). The short version:
 | Setup and rules | 10 min | Open the page, pick 3–5 countries, rename teams if you like, start |
 | Play (5 rounds) | 25–35 min | Read each scenario aloud, run the discussion pauses on rounds 2, 3 and 5, reveal outcomes together |
 | Debrief | 20–30 min | Facilitation question, per-country stories, choice history, "What surprised you most?" |
+
+Before play, or with the debrief, read the [pre-read](pre-read.html): why the game works the way it does, what it gets right about real negotiations, and where it simplifies.
 
 One device runs the console; teams call out choices, or each team reads from a shared screen. The console works on a projector (presenter mode: large type, high contrast, choices hidden until reveal), on laptops, and on phones.
 
