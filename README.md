@@ -67,7 +67,7 @@ Full run-of-show in [`FACILITATOR.md`](FACILITATOR.md). The short version:
 | Play (5 rounds) | 25–35 min | Read each scenario aloud, run the discussion pauses on rounds 2, 3 and 5, reveal outcomes together |
 | Debrief | 20–30 min | Facilitation question, per-country stories, choice history, "What surprised you most?" |
 
-Before play, or with the debrief, read the [pre-read](pre-read.html): why the game works the way it does, what it gets right about real negotiations, and where it simplifies.
+Before play, or with the debrief, read the [background reading](background-reading.html): why the game works the way it does, what it gets right about real negotiations, and where it simplifies.
 
 One device runs the console; teams call out choices, or each team reads from a shared screen. The console works on a projector (presenter mode: large type, high contrast, choices hidden until reveal), on laptops, and on phones.
 
