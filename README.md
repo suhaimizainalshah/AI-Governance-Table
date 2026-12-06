@@ -8,6 +8,8 @@
 
 **A facilitated AI governance negotiation simulation for 3–5 players, designed for workshops.**
 
+An educational simulation, not a forecast: the countries, dilemmas and outcomes are invented to prompt discussion.
+
 Three to five teams each lead a fictional country in the Meranti Compact through five rounds of AI governance dilemmas: a synthetic video before an election, a compute cutoff, regulators with no resources, a data border, and the final vote on one framework or eleven. Every country starts equal. The winner is not the most powerful — it is the country with the highest **Governance Index**, the average of Safety, Trust and Capacity.
 
 No accounts. No server. No data leaves the room: the whole game is a single web page that runs offline in the browser.
